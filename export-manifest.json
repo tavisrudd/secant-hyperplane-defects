@@ -1,0 +1,266 @@
+{
+  "content_sha256": "b4bc5627c681d9916dc00a8a3abfb47e3cd296cd57eaa31f3f7bcd17cbf94112",
+  "excluded_path_count": 2,
+  "excluded_release_outputs": [],
+  "excluded_symlinks": [],
+  "files": [
+    {
+      "bytes": 108,
+      "mode": "100644",
+      "path": ".gitignore",
+      "role": "export-support",
+      "sha256": "8aec252fe1e8e2a04924eeac30581deea8368b151c9e82d6601a1d6393be8b27",
+      "source_blob": null
+    },
+    {
+      "bytes": 1745,
+      "mode": "100644",
+      "path": ".zenodo.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "357fc8ffa53782c493721e6c5408992204f74f2cacae675ec0e01a4ec39919d2",
+      "source_blob": "83946f7908675cce1c0ee39be000a5493fd15293"
+    },
+    {
+      "bytes": 470,
+      "mode": "100644",
+      "path": "LICENSE",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "55bd30dbbfb4a62d77bfd74a183e68ac3fa392c12802e0b56ad02613b9248d7c",
+      "source_blob": "48fe1688b86d4e1feef1d929170e74cc8adff356"
+    },
+    {
+      "bytes": 911,
+      "mode": "100644",
+      "path": "Makefile",
+      "rewrites": [
+        {
+          "expected_count": 1,
+          "new": "TEXSHELL ?= nix develop .\\#manuscript --command",
+          "old": "TEXSHELL ?= nix develop ..\\#manuscript --command",
+          "reason": "the standalone repository carries its own pinned manuscript flake"
+        },
+        {
+          "expected_count": 1,
+          "new": ".PHONY: all check evidence manuscript warnings clean distclean",
+          "old": ".PHONY: all check lint evidence manuscript warnings clean distclean",
+          "reason": "the monorepo-wide TeX lint helper is outside the standalone repository boundary"
+        },
+        {
+          "expected_count": 1,
+          "new": "all: manuscript",
+          "old": "all: lint manuscript",
+          "reason": "the monorepo-wide TeX lint helper is outside the standalone repository boundary"
+        },
+        {
+          "expected_count": 1,
+          "new": "check: evidence manuscript warnings",
+          "old": "check: lint evidence manuscript warnings",
+          "reason": "the monorepo-wide TeX lint helper is outside the standalone repository boundary"
+        },
+        {
+          "expected_count": 1,
+          "new": "",
+          "old": "lint:\n\t$(PYTHON) ../scripts/lint_tex_spacing.py $(SOURCE) sections/*.tex\n\n",
+          "reason": "the monorepo-wide TeX lint helper is outside the standalone repository boundary"
+        },
+        {
+          "expected_count": 1,
+          "new": "manuscript: $(SOURCE) sections/*.tex\n",
+          "old": "manuscript: $(SOURCE) sections/*.tex\n\t$(PYTHON) ../scripts/lint_tex_spacing.py $(SOURCE) sections/*.tex\n",
+          "reason": "the monorepo-wide TeX lint helper is outside the standalone repository boundary"
+        }
+      ],
+      "role": "support",
+      "sha256": "96db8789a1619fb6ceb5f5630d897a10b927edeb1fd7b89d8551c0053da22247",
+      "source_blob": "be604cc801e3063c803cb4f26340082b63d5e0d0"
+    },
+    {
+      "bytes": 511,
+      "mode": "100644",
+      "path": "PROVENANCE.md",
+      "role": "provenance",
+      "sha256": "3e1c04f6e5696e5f4ed9f13477cf390575462b553f8d8a673ed09bae8d6a49f7",
+      "source_blob": null
+    },
+    {
+      "bytes": 3583,
+      "mode": "100644",
+      "path": "README.md",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "fc007315f1df87f09b9857c33e53774a06fd59b57b4c958418afb050d1e3e1be",
+      "source_blob": "bf6d82e4600ff3a185e6be89f7c7733bd2b06c2f"
+    },
+    {
+      "bytes": 567,
+      "mode": "100644",
+      "path": "flake.lock",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "df051f32ccae9c2d47351b9c6c9e03864d80bf3636a9718922b339cf869a94dd",
+      "source_blob": "16c1ef98aa65a10cb021d6b79a3efddb33752cc9"
+    },
+    {
+      "bytes": 660,
+      "mode": "100644",
+      "path": "flake.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "5eb9cc43ac570d45b0ae5375b345dbb32d838801f7cfde38c2db16629c44f08e",
+      "source_blob": "cae1e49a915ff2c9fb6d7e09a9e68cc0cc310b73"
+    },
+    {
+      "bytes": 152352,
+      "mode": "100644",
+      "path": "secant_hyperplane_defects.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "f7232d69efc366d17f14b43737ea77f33b50dea09f70bac684c95e7b14836844",
+      "source_blob": "5afac4e7cc51d3aa5ac42dc314f562518c90cd3d"
+    },
+    {
+      "bytes": 3380,
+      "mode": "100644",
+      "path": "secant_hyperplane_defects.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "28f2aefc99ca6ecfad1d9549e7ffb1986eeea6bafe9a7a0777c7c7c211a70cfb",
+      "source_blob": "90be1c2412649f015a6b714c8d31281c998bb8f7"
+    },
+    {
+      "bytes": 9919,
+      "mode": "100644",
+      "path": "sections/01-introduction.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "d5823a3fbf0a3b2e885e9b68775f8470585dc7ab9033f5d404b75642da168fe0",
+      "source_blob": "66fce1abfd2df3a303f4833ff7d27c0af28fe805"
+    },
+    {
+      "bytes": 5095,
+      "mode": "100644",
+      "path": "sections/02-preliminaries.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "34f5f34a3565ce535d5e4bbeee64afa52a9277881f02a95cf48af2bb86c66ebe",
+      "source_blob": "bc00bccc613cec05abad8aaa6061c7095b8bf3ec"
+    },
+    {
+      "bytes": 4688,
+      "mode": "100644",
+      "path": "sections/03-hyperplane-loss.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "a5f847e75acc709d0a649e132850955d75cc31bb2ab650e47e2c8c2b031d13b7",
+      "source_blob": "2d75e70406a672f610e3eb058bb16c813d7ceeb7"
+    },
+    {
+      "bytes": 3288,
+      "mode": "100644",
+      "path": "sections/04-secant-hyperplane-moments.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "4586f2bc4a6920665b574ce486ea9db718c24f893dfd4158f401efc567ffba50",
+      "source_blob": "a2b69a40010e88bc5650a8d05ad21f6581aafa21"
+    },
+    {
+      "bytes": 5772,
+      "mode": "100644",
+      "path": "sections/05-integer-feasibility.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "5d181d6d038bfeb47a3d591a5cec19916c1879a16acc02875c40bbbd6be7003b",
+      "source_blob": "cb966aad186b29b969dc253c0432a8f6741b33a2"
+    },
+    {
+      "bytes": 3245,
+      "mode": "100644",
+      "path": "sections/06-coverage.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "4e7820e9011dc217fdd5acd1413f5de6595af08eb27816f04f923645119e4520",
+      "source_blob": "df016eed72d2822a5d53422e4be18de5262b608e"
+    },
+    {
+      "bytes": 6891,
+      "mode": "100644",
+      "path": "sections/07-exclusions.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "1a9b89737455a0a5b635bf1eecbe067429532e409778cac79a099654effb6aa6",
+      "source_blob": "8cae525c568b09bf6377ccb8733eff9cc67a4397"
+    },
+    {
+      "bytes": 6623,
+      "mode": "100644",
+      "path": "sections/08-limits.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "49551dbda159932f7be8a45c43d2d1d807678f598f5d4d03a29c803e1549beaf",
+      "source_blob": "1e4e29a32182ed09409d890d23efa1672656e3f0"
+    },
+    {
+      "bytes": 2614,
+      "mode": "100644",
+      "path": "sections/09-conclusion.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "8cc9d205d876160afe2c882b3046850e49d1814101cc6efcc87b40252b301b7a",
+      "source_blob": "47e872e440cdcbb25e11b8d88d1ee7948bfc22b5"
+    },
+    {
+      "bytes": 3294,
+      "mode": "100644",
+      "path": "sections/bibliography.tex",
+      "rewrites": [],
+      "role": "manuscript-source",
+      "sha256": "889ae8e3233fee5416d826fab7d82b31201abe2c2a229bdf76b42cad616e779b",
+      "source_blob": "53643d5f76b7d05595d627a14cdd8eaaf97f7923"
+    },
+    {
+      "bytes": 2252,
+      "mode": "100644",
+      "path": "verification/README.md",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "26ff786ffb9c7464124712fd1636643a7b12b64c57af2e8bafaf86bdd57b5039",
+      "source_blob": "cdb3eebc9973a0aa772c7342a8c50e303e6b40b3"
+    },
+    {
+      "bytes": 12004,
+      "mode": "100644",
+      "path": "verification/check_secant_hyperplane_defects.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "ebef64f6a9353d974fd128db743b3ddd167a78c07d3b44a5dd2215e034fa10f7",
+      "source_blob": "5b855626a508b1a821df87d22e91fc52ba640765"
+    },
+    {
+      "bytes": 59976,
+      "mode": "100644",
+      "path": "verification/secant-hyperplane-checks.json",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "981c6985b1214ae06bd1c591fdccceac1e6b7039369c28cda1b9a68339e3b5c6",
+      "source_blob": "3aec492e2f71d44394e64f4fb527c399a71549c9"
+    },
+    {
+      "bytes": 96,
+      "mode": "100644",
+      "path": "verification/secant-hyperplane-checks.sha256",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "6c8288e95d55db92c9212f58019dcadcf0767fe2f5712dba103196187c6000ff",
+      "source_blob": "62427a71c355c304fb47790e7134e2c3d759d48f"
+    }
+  ],
+  "github": "tavisrudd/secant-hyperplane-defects",
+  "main_sources": [
+    "secant_hyperplane_defects.tex"
+  ],
+  "manifest_self_excluded": true,
+  "repository": "secant-hyperplane-defects",
+  "schema_version": 1
+}
