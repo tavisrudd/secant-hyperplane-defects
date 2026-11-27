@@ -70,9 +70,11 @@ that, with \(r(x)=\#\{\ell:x\in Y_\ell\}\),
  integers \(z_{\ell,1},\dots,z_{\ell,\theta_{d-2}}\) with
  \(\sum_iz_{\ell,i}=k-2\) and \(\sum_i\binom{z_{\ell,i}}{2}=T_\ell\);
 \item \(T_\ell\in\{0,1\}\) for every \(\ell\), so at most
- \(6M=2\Lambda_0=o(N)\) pairs have \(T_\ell>0\).
+ \(6M=2\Lambda_0\) pairs have \(T_\ell>0\), which is \(o(N)\) whenever
+ \(\Lambda_0=o(k^2)\).
 \end{enumerate}
-The hypotheses hold for all large \(q\) whenever \(k\) is within a
+The hypotheses, together with \(\Lambda_0=o(k^2)\), hold for all large
+\(q\) whenever \(k\) is within a
 bounded distance of the smallest integer satisfying the counting bound
 and \(\Lambda_0\equiv0\pmod3\).
 \end{proposition}
@@ -100,7 +102,8 @@ entries \(1\) when \(T_\ell=1\), and \(k-2\) entries \(1\) when
 holds for large \(q\) because \(\theta_{d-2}\ge q^{d-2}\) and
 \(k\asymp q^{(d-1)/2}\) with \(d\ge4\).  Finally, near the counting bound
 \(\Lambda_0=O(kq)\), and \(kq=o(k^2)\) since \(k\asymp q^{(d-1)/2}\) with
-\(d\ge4\); so \(\Lambda_0\le k(k-1)/24\) for large \(q\).
+\(d\ge4\); so \(\Lambda_0=o(k^2)\), and in particular
+\(\Lambda_0\le k(k-1)/24\) for large \(q\).
 \end{proof}
 
 The data of the proposition are not a cap: no ambient space is present,
