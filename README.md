@@ -1,10 +1,12 @@
 # Secant–Hyperplane Defects of Complete Caps
 
-## Read the paper
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22556906-blue.svg)](https://doi.org/10.5281/zenodo.22556906) · Originally published 2026-09-07 ([10.5281/zenodo.22556907](https://doi.org/10.5281/zenodo.22556907))
 
-[**Open the paper (PDF) →**](secant_hyperplane_defects.pdf)
+Tavis Rudd · November 2026
 
-**Title:** *Secant–Hyperplane Defects of Complete Caps*
+[Manuscript (PDF)](secant_hyperplane_defects.pdf) · [TeX source](secant_hyperplane_defects.tex) · [Verification guide](verification/README.md)
+
+**We show that every hyperplane carries a prescribed quadratic share of the overlap loss of a complete cap in PG(d,q), and use the resulting admissible section sizes to exclude complete caps of size 31 in PG(4,7), 37 in PG(4,8), 97 in PG(4,16), 293 in PG(6,8) and 387 in PG(6,9), each equal to the counting bound.**
 
 A `k`-cap in `PG(d,q)` is a set of `k` points, no three collinear. It is
 complete when every point off it lies on a secant, equivalently when the
@@ -84,12 +86,17 @@ for what the scan does and does not establish.
 ## AI assistance
 
 This project was developed with extensive assistance from OpenAI Codex and
-Anthropic Claude in proof exploration, literature research, exact computation,
+Anthropic Claude. Under the author's direction, the systems assisted with proof exploration, literature research, exact computation,
 adversarial review, and drafting. The author checked the arguments,
 computations, code, and cited sources, reviewed and edited all AI-assisted
 material, and assumes responsibility for all content.
 
+## Citation
+
+Tavis Rudd, *Secant–Hyperplane Defects of Complete Caps*, November 2026, DOI
+[10.5281/zenodo.22556906](https://doi.org/10.5281/zenodo.22556906). The repository
+is `tavisrudd/secant-hyperplane-defects` on GitHub.
+
 ## License
 
-The contents of this repository are licensed under the Creative Commons
-Attribution 4.0 International License; see [`LICENSE`](LICENSE).
+Creative Commons Attribution 4.0 International. [License text](LICENSE)
