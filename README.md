@@ -4,7 +4,7 @@
 
 Tavis Rudd · November 2026
 
-[Manuscript (PDF)](secant_hyperplane_defects.pdf) · [TeX source](secant_hyperplane_defects.tex) · [Verification guide](verification/README.md)
+[Manuscript (PDF)](https://tavisrudd.github.io/secant-hyperplane-defects/secant_hyperplane_defects.pdf) · [TeX source](secant_hyperplane_defects.tex) · [Verification guide](verification/README.md)
 
 **We show that every hyperplane carries a prescribed quadratic share of the overlap loss of a complete cap in PG(d,q), and use the resulting admissible section sizes to exclude complete caps of size 31 in PG(4,7), 37 in PG(4,8), 97 in PG(4,16), 293 in PG(6,8) and 387 in PG(6,9), each equal to the counting bound.**
 
