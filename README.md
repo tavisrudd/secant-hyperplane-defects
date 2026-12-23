@@ -2,7 +2,7 @@
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22556906-blue.svg)](https://doi.org/10.5281/zenodo.22556906) · Originally published 2026-09-07 ([10.5281/zenodo.22556907](https://doi.org/10.5281/zenodo.22556907))
 
-Tavis Rudd · November 2026
+Tavis Rudd · December 2026
 
 [Manuscript (PDF)](https://tavisrudd.github.io/secant-hyperplane-defects/secant_hyperplane_defects.pdf) · [TeX source](secant_hyperplane_defects.tex) · [Verification guide](verification/README.md)
 

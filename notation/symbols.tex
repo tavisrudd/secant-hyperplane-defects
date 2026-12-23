@@ -1,0 +1,780 @@
+% Scoped symbol definitions for "Secant--Hyperplane Defects of Complete Caps".
+
+% --- Opening / abstract ---
+\ReaderSymbol{paper-start}{\PG}
+  {Projective space}{Finite projective space}
+  {The $d$-dimensional projective space $\PG(d,q)$ over the finite field of order $q$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{d}
+  {Projective dimension}{Integer $\ge2$}
+  {The dimension of the ambient projective space $\PG(d,q)$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{q}
+  {Field order}{Prime power}
+  {The order of the finite field underlying $\PG(d,q)$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{k}
+  {Cap size}{Positive integer}
+  {The number of points in the complete $k$-cap.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{paper-start}{s}
+  {Hyperplane section size}{Nonnegative integer}
+  {The number of cap points lying in a hyperplane.}
+  {}
+  {thm:hyperplane-loss}
+\ReaderSymbol{paper-start}{\theta_d}
+  {Projective space point count}{Positive integer}
+  {The number of points $\theta_j=(q^{j+1}-1)/(q-1)$ of $\PG(j,q)$, evaluated here at $j=d$ or $d-1$.}
+  {}
+  {eq:counting-bound}
+\ReaderAlias{paper-start}{\theta_d}{\theta_{d-1}}
+
+% --- Section 1: Introduction ---
+\ReaderUse{sec:introduction}{paper-start}{\PG}
+\ReaderUse{sec:introduction}{paper-start}{d}
+\ReaderUse{sec:introduction}{paper-start}{q}
+\ReaderSymbol{sec:introduction}{k}
+  {Cap size}{Positive integer}
+  {The number of points of the $k$-cap $A$.}
+  {}
+  {sec:introduction}
+\ReaderUse{sec:introduction}{paper-start}{s}
+\ReaderSymbol{sec:introduction}{t_2}
+  {Minimum complete cap size}{Positive integer}
+  {The smallest size $t_2(d,q)$ of a complete cap in $\PG(d,q)$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\theta_j}
+  {Projective space point count}{Nonnegative integer}
+  {The number of points $\theta_j=(q^{j+1}-1)/(q-1)$ of $\PG(j,q)$, with $\theta_j=0$ for $j<0$.}
+  {}
+  {eq:counting-bound}
+\ReaderAlias{sec:introduction}{\theta_j}{\theta_d}
+\ReaderAlias{sec:introduction}{\theta_j}{\theta_{d-1}}
+\ReaderAlias{sec:introduction}{\theta_j}{\theta_{d-2}}
+\ReaderAlias{sec:introduction}{\theta_j}{\theta_{d-3}}
+\ReaderAlias{sec:introduction}{\theta_j}{\theta_{d-4}}
+\ReaderSymbol{eq:counting-bound}{j}
+  {Dimension index}{Integer}
+  {The dimension parameter in the projective point count $\theta_j=(q^{j+1}-1)/(q-1)$.}
+  {}
+  {eq:counting-bound}
+\ReaderSymbol{sec:introduction}{\Lambda_0}
+  {Complete-cap overlap loss}{Integer}
+  {The slack $\binomtwo{k}(q-1)-\theta_d+k$ of the counting bound, equal to the overlap loss of a complete $k$-cap.}
+  {}
+  {eq:loss}
+\ReaderSymbol{sec:introduction}{A}
+  {Cap}{Set of $k$ points in $\PG(d,q)$}
+  {A $k$-cap in $\PG(d,q)$, meaning a set of $k$ points with no three collinear.}
+  {}
+  {thm:hyperplane-loss}
+\ReaderSymbol{sec:introduction}{x}
+  {External point}{Point in $\PG(d,q)\setminus A$}
+  {A point off the cap $A$ whose secant index $r(x)$ is counted.}
+  {}
+  {thm:hyperplane-loss}
+\ReaderSymbol{sec:introduction}{r}
+  {Secant index}{Nonnegative integer function}
+  {For $x\notin A$, the number $r(x)$ of secants of $A$ passing through $x$.}
+  {}
+  {thm:hyperplane-loss}
+\ReaderSymbol{sec:introduction}{\Pi}
+  {Hyperplane}{Codimension-one subspace}
+  {A hyperplane of $\PG(d,q)$.}
+  {}
+  {thm:hyperplane-loss}
+\ReaderSymbol{sec:introduction}{Q}
+  {Hyperplane loss polynomial}{Quadratic function of $s$}
+  {The prescribed loss $Q(s)=\binomtwo{k}-\theta_{d-1}+q\binomtwo{s}-(k-2)s$ inside a hyperplane meeting $A$ in $s$ points.}
+  {}
+  {eq:hyperplane-loss}
+\ReaderSymbol{sec:introduction}{\cS}
+  {Admissible section-size set}{Finite set of integers}
+  {The set $\{s:0\le Q(s)\le\Lambda_0\}$ of hyperplane section sizes permitted for a complete $k$-cap.}
+  {}
+  {eq:admissible}
+\ReaderSymbol{sec:introduction}{\ell}
+  {Secant}{Line in $\PG(d,q)$}
+  {A line meeting the cap $A$ in two points.}
+  {}
+  {thm:secant-hyperplane-moments}
+\ReaderSymbol{sec:introduction}{T_\ell}
+  {Coplanar quadruples through a secant}{Nonnegative integer}
+  {The number of coplanar four-subsets of $A$ containing both endpoints of the secant $\ell$.}
+  {}
+  {thm:secant-hyperplane-moments}
+\ReaderSymbol{sec:introduction}{w_\Pi}
+  {Reduced section size}{Nonnegative integer}
+  {For a hyperplane $\Pi\supset\ell$, the number $|A\cap\Pi|-2$ of cap points in $\Pi$ off $\ell$.}
+  {}
+  {thm:secant-hyperplane-moments}
+\ReaderSymbol{sec:introduction}{c}
+  {Collision proportion constant}{Positive constant}
+  {A positive constant in the question whether a positive proportion of secants carry $T_\ell\ge cq$ collisions.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{o}
+  {Little-o notation}{Asymptotic bound}
+  {Standard little-o asymptotic notation as $q\to\infty$.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{n}
+  {Projective dimension in cited work}{Positive integer}
+  {The dimension of $\PG(n,q)$ or $\PG(n,2)$ in the cited results of Thas and Wehlau.}
+  {}
+  {sec:introduction}
+\ReaderSymbol{sec:introduction}{\varphi_m}
+  {Secant-local coverage envelope}{Nondecreasing function}
+  {The minimum coverage-loss contribution on a secant as a function of its collision count, defined in Section~\ref{sec:coverage}.}
+  {}
+  {eq:phi}
+
+% --- Section 2: Caps, secants, and two families of identities ---
+\ReaderUse{sec:preliminaries}{paper-start}{\PG}
+\ReaderUse{sec:preliminaries}{paper-start}{d}
+\ReaderUse{sec:preliminaries}{paper-start}{q}
+\ReaderSymbol{sec:preliminaries}{k}
+  {Cap size}{Integer $\ge4$}
+  {The number of points of the $k$-cap $A$, with $k\ge4$ in this section.}
+  {}
+  {sec:preliminaries}
+\ReaderUse{sec:preliminaries}{sec:introduction}{A}
+\ReaderUse{sec:preliminaries}{sec:introduction}{x}
+\ReaderUse{sec:preliminaries}{sec:introduction}{r}
+\ReaderUse{sec:preliminaries}{sec:introduction}{\Lambda_0}
+\ReaderUse{sec:preliminaries}{sec:introduction}{\ell}
+\ReaderUse{sec:preliminaries}{sec:introduction}{T_\ell}
+\ReaderAlias{sec:preliminaries}{T_\ell}{T_{ab}}
+\ReaderUse{sec:preliminaries}{sec:introduction}{\Pi}
+\ReaderUse{sec:preliminaries}{eq:counting-bound}{j}
+\ReaderSymbol{sec:preliminaries}{\theta_j}
+  {Projective space point count}{Nonnegative integer}
+  {The number of points $\theta_j=(q^{j+1}-1)/(q-1)$ of $\PG(j,q)$, with $\theta_j=0$ for $j<0$.}
+  {}
+  {sec:preliminaries}
+\ReaderAlias{sec:preliminaries}{\theta_j}{\theta_d}
+\ReaderAlias{sec:preliminaries}{\theta_j}{\theta_{d-1}}
+\ReaderAlias{sec:preliminaries}{\theta_j}{\theta_{d-2}}
+\ReaderSymbol{sec:preliminaries}{N}
+  {Number of secants}{Positive integer}
+  {The number $N=\binomtwo{k}$ of secants of the $k$-cap $A$.}
+  {}
+  {sec:preliminaries}
+\ReaderSymbol{sec:preliminaries}{m}
+  {Maximum secant index}{Positive integer}
+  {The integer $m=\lfloor k/2\rfloor$, an upper bound on $r(x)$ for every $x\notin A$.}
+  {}
+  {sec:preliminaries}
+\ReaderSymbol{sec:preliminaries}{Y}
+  {Covered point set}{Subset of $\PG(d,q)\setminus A$}
+  {The set of points off $A$ lying on at least one secant ($r(x)\ge1$).}
+  {}
+  {sec:preliminaries}
+\ReaderSymbol{sec:preliminaries}{\Lambda}
+  {Overlap loss}{Nonnegative integer}
+  {The total overlap loss $\Lambda(A)=\sum_{x\in Y}(r(x)-1)=N(q-1)-|Y|$ of the cap $A$.}
+  {}
+  {eq:overlap-loss}
+\ReaderSymbol{sec:preliminaries}{c_4}
+  {Coplanar quadruple count}{Nonnegative integer}
+  {The number $c_4(A)$ of four-subsets of $A$ contained in a plane.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:preliminaries}{a}
+  {First secant endpoint}{Point in $A$}
+  {One of the two endpoints $a,b$ of the secant $\ell$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:preliminaries}{b}
+  {Second secant endpoint}{Point in $A$}
+  {The other of the two endpoints $a,b$ of the secant $\ell$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:preliminaries}{B}
+  {Four-subset of the cap}{Subset of $A$ of size $4$}
+  {A four-subset of $A$ containing the endpoints $a,b$ of $\ell$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:preliminaries}{\pi}
+  {Plane through a secant}{$2$-dimensional subspace}
+  {A plane of $\PG(d,q)$ containing the secant $\ell$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:preliminaries}{z_\pi}
+  {Plane cap occupancy}{Nonnegative integer}
+  {The number of points of $A\setminus\{a,b\}$ lying in the plane $\pi\supset\ell$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:preliminaries}{c}
+  {Third quadruple point}{Point in $A\setminus\{a,b\}$}
+  {One of the two further points $c,d$ in a four-subset $\{a,b,c,d\}$ containing the endpoints of $\ell$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{scope:pencil-quadruple}{d}
+  {Fourth quadruple point}{Point in $A\setminus\{a,b\}$}
+  {The fourth point of a four-subset $\{a,b,c,d\}$ containing the endpoints of $\ell$.}
+  {}
+  {sec:pencil}
+\ReaderSymbol{sec:preliminaries}{s_\Pi}
+  {Hyperplane section size}{Nonnegative integer}
+  {The number $|A\cap\Pi|$ of cap points lying in the hyperplane $\Pi$.}
+  {}
+  {sec:character}
+\ReaderSymbol{sec:preliminaries}{G}
+  {Generator matrix}{$(d+1)\times k$ matrix over $\F_q$}
+  {A matrix whose $k$ columns are vector representatives of the points of the cap $A$.}
+  {}
+  {sec:coding}
+\ReaderSymbol{sec:preliminaries}{C_A}
+  {Cap linear code}{Projective $[k,d+1]_q$ code}
+  {The row space of the generator matrix $G$ attached to the complete cap $A$.}
+  {}
+  {sec:coding}
+\ReaderSymbol{sec:preliminaries}{C_A^\perp}
+  {Dual cap code}{$[k,k-d-1]_q$ code of minimum distance $\ge4$}
+  {The orthogonal dual of $C_A$, having $G$ as parity-check matrix, minimum distance at least $4$, and covering radius $2$ when $A$ is complete (minimum distance $5$ for the $5$-cap in $\PG(3,2)$ and the $11$-cap in $\PG(4,3)$).}
+  {}
+  {sec:coding}
+\ReaderSymbol{sec:preliminaries}{\F_q^{d+1}}
+  {Ambient coordinate space}{$(d+1)$-dimensional $\F_q$-space}
+  {The vector space over the field of order $q$ whose $1$-spaces form $\PG(d,q)$.}
+  {}
+  {sec:coding}
+
+% --- Section 3: The hyperplane loss identity ---
+\ReaderUse{sec:hyperplane-loss}{paper-start}{\PG}
+\ReaderUse{sec:hyperplane-loss}{paper-start}{d}
+\ReaderUse{sec:hyperplane-loss}{paper-start}{q}
+\ReaderUse{sec:hyperplane-loss}{sec:introduction}{k}
+\ReaderUse{sec:hyperplane-loss}{paper-start}{s}
+\ReaderUse{sec:hyperplane-loss}{sec:introduction}{A}
+\ReaderUse{sec:hyperplane-loss}{sec:introduction}{x}
+\ReaderUse{sec:hyperplane-loss}{sec:introduction}{r}
+\ReaderUse{sec:hyperplane-loss}{sec:introduction}{\Pi}
+\ReaderUse{sec:hyperplane-loss}{sec:introduction}{Q}
+\ReaderUse{sec:hyperplane-loss}{sec:introduction}{\Lambda_0}
+\ReaderUse{sec:hyperplane-loss}{sec:introduction}{\cS}
+\ReaderUse{sec:hyperplane-loss}{sec:preliminaries}{N}
+\ReaderUse{sec:hyperplane-loss}{sec:preliminaries}{\Lambda}
+\ReaderUse{sec:hyperplane-loss}{sec:preliminaries}{s_\Pi}
+\ReaderSymbol{sec:hyperplane-loss}{\theta_{d-1}}
+  {Projective space point count}{Positive integer}
+  {The number of points $\theta_j=(q^{j+1}-1)/(q-1)$ of $\PG(j,q)$, evaluated here at $j=d-1$ or $d$.}
+  {}
+  {eq:counting-bound}
+\ReaderAlias{sec:hyperplane-loss}{\theta_{d-1}}{\theta_d}
+\ReaderSymbol{proof-thm:hyperplane-loss}{x}
+  {Hyperplane point}{Point in $\Pi$}
+  {A point of the hyperplane $\Pi$, including cap points in $A\cap\Pi$ in the extended sum and restricted to $\Pi\setminus A$ after subtracting their contributions.}
+  {}
+  {proof-thm:hyperplane-loss}
+\ReaderSymbol{proof-thm:hyperplane-loss}{r}
+  {Extended secant index}{Nonnegative integer function}
+  {The number of secants of $A$ through a point, extended from $\PG(d,q)\setminus A$ to cap points by $r(a)=k-1$ for $a\in A$.}
+  {}
+  {proof-thm:hyperplane-loss}
+\ReaderSymbol{proof-thm:hyperplane-loss}{a}
+  {Cap point}{Point in $A$}
+  {A point of the cap $A$, to which the secant index is extended by $r(a)=k-1$.}
+  {}
+  {proof-thm:hyperplane-loss}
+\ReaderSymbol{lem:admissible-shape}{\sigma_1}
+  {Smaller root of Q}{Real number}
+  {The smaller real root of the hyperplane loss quadratic $Q(s)$, with $\sigma_1\le\sigma_2$.}
+  {}
+  {lem:admissible-shape}
+\ReaderSymbol{lem:admissible-shape}{\sigma_2}
+  {Larger root of Q}{Real number}
+  {The larger real root of the hyperplane loss quadratic $Q(s)$, with $\sigma_1\le\sigma_2$.}
+  {}
+  {lem:admissible-shape}
+\ReaderSymbol{proof-lem:admissible-shape}{s^*}
+  {Vertex of Q}{Real number}
+  {The minimizer $s^*=\tfrac12+(k-2)/q$ of the hyperplane loss quadratic $Q(s)$.}
+  {}
+  {proof-lem:admissible-shape}
+\ReaderSymbol{proof-lem:admissible-shape}{j}
+  {Run step distance}{Nonnegative integer}
+  {The integer offset $j\ge0$ from a section size $s$ along a monotone branch of $Q$.}
+  {}
+  {proof-lem:admissible-shape}
+\ReaderSymbol{sec:hyperplane-loss}{O}
+  {Big-O notation}{Asymptotic bound}
+  {Standard big-O asymptotic notation.}
+  {}
+  {sec:hyperplane-loss}
+\ReaderSymbol{sec:hyperplane-loss}{\cH}
+  {Prescribed hole set}{Subset of $\PG(d,q)\setminus A$}
+  {A prescribed set of $h$ points off $A$ outside which $A$ is complete.}
+  {}
+  {sec:holes}
+\ReaderSymbol{sec:hyperplane-loss}{h}
+  {Hole count}{Nonnegative integer}
+  {The number $h=|\cH|$ of prescribed hole points.}
+  {}
+  {sec:holes}
+\ReaderSymbol{prop:holes}{u}
+  {Uncovered point count}{Integer $0\le u\le h$}
+  {The number of points off $A$ lying on no secant of $A$.}
+  {}
+  {prop:holes}
+\ReaderUse{proof-prop:holes}{prop:holes}{u}
+
+% --- Section 4: Secant--hyperplane moments ---
+\ReaderUse{sec:moments}{paper-start}{\PG}
+\ReaderUse{sec:moments}{paper-start}{d}
+\ReaderUse{sec:moments}{paper-start}{q}
+\ReaderUse{sec:moments}{sec:introduction}{k}
+\ReaderUse{sec:moments}{sec:introduction}{A}
+\ReaderUse{sec:moments}{sec:introduction}{\ell}
+\ReaderUse{sec:moments}{sec:introduction}{T_\ell}
+\ReaderUse{sec:moments}{sec:introduction}{\Pi}
+\ReaderUse{sec:moments}{sec:introduction}{w_\Pi}
+\ReaderUse{sec:moments}{sec:introduction}{n}
+\ReaderUse{sec:moments}{sec:preliminaries}{a}
+\ReaderUse{sec:moments}{sec:preliminaries}{b}
+\ReaderUse{sec:moments}{sec:preliminaries}{C_A}
+\ReaderUse{sec:moments}{sec:preliminaries}{C_A^\perp}
+\ReaderSymbol{sec:moments}{\theta_{d-2}}
+  {Projective space point count}{Nonnegative integer}
+  {The number of points $\theta_j=(q^{j+1}-1)/(q-1)$ of $\PG(j,q)$, with $\theta_{-1}=0$.}
+  {}
+  {eq:counting-bound}
+\ReaderAlias{sec:moments}{\theta_{d-2}}{\theta_{d-3}}
+\ReaderAlias{sec:moments}{\theta_{d-2}}{\theta_{d-4}}
+\ReaderAlias{sec:moments}{\theta_{d-2}}{\theta_{-1}}
+\ReaderSymbol{proof-thm:secant-hyperplane-moments}{u}
+  {Further cap point}{Point in $A\setminus\{a,b\}$}
+  {A cap point off the fixed secant $\ell=ab$.}
+  {}
+  {proof-thm:secant-hyperplane-moments}
+\ReaderSymbol{proof-thm:secant-hyperplane-moments}{v}
+  {Second further cap point}{Point in $A\setminus\{a,b\}$}
+  {The second point in an unordered pair $\{u,v\}\subseteq A\setminus\{a,b\}$ off $\ell=ab$.}
+  {}
+  {proof-thm:secant-hyperplane-moments}
+
+% --- Section 5: Integer feasibility and local bounds ---
+\ReaderUse{sec:feasibility}{paper-start}{\PG}
+\ReaderUse{sec:feasibility}{paper-start}{d}
+\ReaderUse{sec:feasibility}{paper-start}{q}
+\ReaderUse{sec:feasibility}{paper-start}{k}
+\ReaderUse{sec:feasibility}{paper-start}{s}
+\ReaderUse{sec:feasibility}{sec:introduction}{A}
+\ReaderUse{sec:feasibility}{sec:introduction}{x}
+\ReaderUse{sec:feasibility}{sec:introduction}{r}
+\ReaderUse{sec:feasibility}{sec:introduction}{Q}
+\ReaderUse{sec:feasibility}{sec:introduction}{\cS}
+\ReaderUse{sec:feasibility}{sec:introduction}{\ell}
+\ReaderUse{sec:feasibility}{sec:introduction}{T_\ell}
+\ReaderUse{sec:feasibility}{sec:introduction}{w_\Pi}
+\ReaderUse{sec:feasibility}{sec:preliminaries}{N}
+\ReaderUse{sec:feasibility}{sec:preliminaries}{m}
+\ReaderSymbol{sec:feasibility}{\theta_d}
+  {Projective space point count}{Nonnegative integer}
+  {The number of points $\theta_j=(q^{j+1}-1)/(q-1)$ of $\PG(j,q)$, with $\theta_j=0$ for $j<0$.}
+  {}
+  {eq:counting-bound}
+\ReaderAlias{sec:feasibility}{\theta_d}{\theta_{d-1}}
+\ReaderAlias{sec:feasibility}{\theta_d}{\theta_{d-2}}
+\ReaderAlias{sec:feasibility}{\theta_d}{\theta_{d-3}}
+\ReaderAlias{sec:feasibility}{\theta_d}{\theta_{d-4}}
+\ReaderSymbol{sec:feasibility}{b_s}
+  {Global hyperplane count}{Nonnegative integer}
+  {The number of hyperplanes of $\PG(d,q)$ meeting $A$ in $s$ points.}
+  {}
+  {sec:feasibility}
+\ReaderAlias{sec:feasibility}{b_s}{b_{s_2}}
+\ReaderSymbol{sec:feasibility}{s_1}
+  {Smaller admissible size}{Nonnegative integer}
+  {The first element of a two-element admissible set $\cS=\{s_1,s_2\}$.}
+  {}
+  {sec:feasibility}
+\ReaderSymbol{sec:feasibility}{s_2}
+  {Larger admissible size}{Nonnegative integer}
+  {The second element of a two-element admissible set $\cS=\{s_1,s_2\}$.}
+  {}
+  {sec:feasibility}
+\ReaderSymbol{sec:feasibility}{t}
+  {Hyperplanes through a secant}{Positive integer}
+  {The count $t=\theta_{d-2}$ of hyperplanes containing a fixed secant $\ell$.}
+  {}
+  {eq:local-constants}
+\ReaderSymbol{sec:feasibility}{R}
+  {Local first moment}{Nonnegative integer}
+  {The sum $R=(k-2)\theta_{d-3}$ of reduced section sizes $w_\Pi$ over hyperplanes through $\ell$.}
+  {}
+  {eq:local-constants}
+\ReaderSymbol{sec:feasibility}{C_0}
+  {Local baseline second moment}{Nonnegative integer}
+  {The constant term $C_0=\binomtwo{k-2}\theta_{d-4}$ in the second moment through $\ell$.}
+  {}
+  {eq:local-constants}
+\ReaderSymbol{sec:feasibility}{D}
+  {Local moment modulus}{Positive integer}
+  {The factor $D=q^{d-3}$ multiplying $T_\ell$ in the second moment through $\ell$.}
+  {}
+  {eq:local-constants}
+\ReaderSymbol{sec:feasibility}{w}
+  {Reduced section size}{Element of $\cS-2$}
+  {A reduced section size $s-2$ for a hyperplane through $\ell$.}
+  {}
+  {thm:local-bounds}
+\ReaderSymbol{sec:feasibility}{b_w}
+  {Local hyperplane count}{Nonnegative integer}
+  {The number of hyperplanes through $\ell$ with reduced section size $w$.}
+  {}
+  {thm:local-bounds}
+\ReaderSymbol{sec:feasibility}{P_{\min}}
+  {Minimum feasible second moment}{Nonnegative integer}
+  {The smallest value of $\sum_w\binom{w}{2}b_w$ over nonnegative integer solutions of the first two local equations meeting the congruence modulo $D$.}
+  {}
+  {thm:local-bounds}
+\ReaderSymbol{sec:feasibility}{P_{\max}}
+  {Maximum feasible second moment}{Nonnegative integer}
+  {The largest value of $\sum_w\binom{w}{2}b_w$ over nonnegative integer solutions of the first two local equations meeting the congruence modulo $D$.}
+  {}
+  {thm:local-bounds}
+\ReaderSymbol{sec:feasibility}{a}
+  {Lower bracket value}{Element of support}
+  {The largest element of the support ($\cS-2$ or $W$) with $a\le R/t$.}
+  {}
+  {lem:bracket}
+\ReaderSymbol{sec:feasibility}{b}
+  {Upper bracket value}{Element of support}
+  {The smallest element of the support ($\cS-2$ or $W$) with $b\ge R/t$.}
+  {}
+  {lem:bracket}
+\ReaderSymbol{lem:bracket}{W}
+  {Finite integer support}{Finite set of nonnegative integers}
+  {The finite support set of the nonnegative integer distribution $(b_w)_{w\in W}$.}
+  {}
+  {lem:bracket}
+\ReaderSymbol{lem:bracket}{w}
+  {Support element}{Element of $W$}
+  {A nonnegative integer in the support set $W$.}
+  {}
+  {lem:bracket}
+\ReaderSymbol{lem:bracket}{b_w}
+  {Support multiplicity}{Nonnegative integer}
+  {The nonnegative integer weight assigned to $w\in W$.}
+  {}
+  {lem:bracket}
+\ReaderSymbol{lem:bracket}{t}
+  {Total weight}{Nonnegative integer}
+  {The zeroth moment $t=\sum_{w\in W}b_w$ of the distribution $(b_w)_{w\in W}$.}
+  {}
+  {lem:bracket}
+\ReaderSymbol{lem:bracket}{R}
+  {First moment}{Nonnegative integer}
+  {The first moment $R=\sum_{w\in W}w\,b_w$ of the distribution $(b_w)_{w\in W}$.}
+  {}
+  {lem:bracket}
+\ReaderUse{proof-lem:bracket}{lem:bracket}{W}
+\ReaderSymbol{proof-lem:bracket}{w}
+  {Integer variable}{Integer}
+  {An arbitrary integer in the algebraic identity at the start of the proof, restricted to elements of the support set $W$ when summed.}
+  {}
+  {proof-lem:bracket}
+\ReaderUse{proof-lem:bracket}{lem:bracket}{b_w}
+\ReaderSymbol{sec:feasibility}{\tau_0}
+  {Bracket lower bound}{Rational number}
+  {The closed-form lower bound $\tau_0=((a+b-1)R-abt-2C_0)/(2D)$ on $T_\ell$.}
+  {}
+  {cor:closed-form}
+\ReaderSymbol{rem:one-sided}{\cS_+}
+  {One-sided admissible set}{Set of integers}
+  {The larger support $\{s:Q(s)\ge0\}$ obtained from the lower half of Theorem~\ref{thm:hyperplane-loss} alone.}
+  {}
+  {rem:one-sided}
+
+% --- Section 6: From collision counts to coverage ---
+\ReaderUse{sec:coverage}{paper-start}{\PG}
+\ReaderUse{sec:coverage}{paper-start}{d}
+\ReaderUse{sec:coverage}{paper-start}{q}
+\ReaderUse{sec:coverage}{sec:introduction}{k}
+\ReaderUse{sec:coverage}{sec:introduction}{A}
+\ReaderUse{sec:coverage}{sec:introduction}{x}
+\ReaderUse{sec:coverage}{sec:introduction}{\Lambda_0}
+\ReaderUse{sec:coverage}{sec:introduction}{\ell}
+\ReaderUse{sec:coverage}{sec:introduction}{T_\ell}
+\ReaderUse{sec:coverage}{sec:preliminaries}{N}
+\ReaderSymbol{sec:coverage}{m}
+  {Envelope capacity parameter}{Integer $\ge2$}
+  {An integer parameter $m\ge2$ in the definition of $\varphi_m$, taken as the maximum secant index $m=\lfloor k/2\rfloor$ in Theorem~\ref{thm:secant-local} and the coverage bounds.}
+  {}
+  {eq:phi}
+\ReaderUse{sec:coverage}{sec:preliminaries}{\Lambda}
+\ReaderUse{sec:coverage}{sec:feasibility}{\tau_0}
+\ReaderSymbol{sec:coverage}{T}
+  {Collision count argument}{Nonnegative integer}
+  {A nonnegative integer argument $T=j(m-1)+\rho$ of the coverage envelope $\varphi_m$.}
+  {}
+  {eq:phi}
+\ReaderSymbol{sec:coverage}{j}
+  {Division quotient}{Nonnegative integer}
+  {The quotient $\lfloor T/(m-1)\rfloor$ in $T=j(m-1)+\rho$, counting coordinates equal to $m$ at the optimum.}
+  {}
+  {eq:phi}
+\ReaderSymbol{sec:coverage}{\rho}
+  {Division remainder}{Integer $0\le\rho<m-1$}
+  {The remainder in $T=j(m-1)+\rho$, giving the fractional contribution $\rho/(\rho+1)$ to $\varphi_m(T)$.}
+  {}
+  {eq:phi}
+\ReaderSymbol{sec:coverage}{\varphi_m}
+  {Secant-local coverage envelope}{Nondecreasing function}
+  {The exact minimum loss contribution $\varphi_m(T)=j(m-1)/m+\rho/(\rho+1)$ on a secant with $T$ collisions.}
+  {}
+  {eq:phi}
+\ReaderSymbol{thm:secant-local}{\beta}
+  {Uniform collision lower bound}{Nonnegative integer}
+  {A lower bound satisfied by $T_\ell\ge\beta$ on every secant $\ell$ of a complete cap.}
+  {}
+  {thm:secant-local}
+\ReaderSymbol{proof-thm:secant-local}{r}
+  {Secant index value}{Positive integer or real variable}
+  {The secant index $r(x)\in[1,m]$ of a covered point $x$, also used as a positive real variable in the concave function $r\mapsto 1-1/r$.}
+  {}
+  {proof-thm:secant-local}
+\ReaderSymbol{proof-thm:secant-local}{L_\ell}
+  {Secant loss share}{Nonnegative real number}
+  {The share $L_\ell=\sum_{x\in\ell\setminus A}(1-1/r(x))$ of the overlap loss assigned to secant $\ell$.}
+  {}
+  {proof-thm:secant-local}
+\ReaderSymbol{sec:coverage}{U}
+  {Plane-fan ceiling}{Nonnegative integer}
+  {The upper bound $\lfloor\tfrac12(\sqrt{(k-2)^2+2(k-2)\Lambda_0}-(k-2))\rfloor$ on $T_\ell$ from the plane-fan inequality.}
+  {}
+  {eq:ceiling}
+
+% --- Section 7: Exclusions at the counting bound ---
+\ReaderUse{sec:exclusions}{paper-start}{\PG}
+\ReaderUse{sec:exclusions}{paper-start}{d}
+\ReaderUse{sec:exclusions}{paper-start}{q}
+\ReaderUse{sec:exclusions}{paper-start}{k}
+\ReaderUse{sec:exclusions}{paper-start}{s}
+\ReaderUse{sec:exclusions}{sec:introduction}{A}
+\ReaderUse{sec:exclusions}{sec:introduction}{Q}
+\ReaderUse{sec:exclusions}{sec:introduction}{\Lambda_0}
+\ReaderUse{sec:exclusions}{sec:introduction}{\cS}
+\ReaderUse{sec:exclusions}{sec:introduction}{\ell}
+\ReaderUse{sec:exclusions}{sec:introduction}{T_\ell}
+\ReaderUse{sec:exclusions}{sec:introduction}{w_\Pi}
+\ReaderUse{sec:exclusions}{sec:introduction}{t_2}
+\ReaderUse{sec:exclusions}{sec:preliminaries}{N}
+\ReaderUse{sec:exclusions}{sec:preliminaries}{m}
+\ReaderUse{sec:exclusions}{proof-lem:admissible-shape}{s^*}
+\ReaderUse{sec:exclusions}{sec:feasibility}{s_1}
+\ReaderUse{sec:exclusions}{sec:feasibility}{s_2}
+\ReaderUse{sec:exclusions}{sec:feasibility}{t}
+\ReaderUse{sec:exclusions}{sec:feasibility}{R}
+\ReaderUse{sec:exclusions}{sec:feasibility}{C_0}
+\ReaderUse{sec:exclusions}{sec:feasibility}{D}
+\ReaderSymbol{sec:exclusions}{a}
+  {Lower bracket value}{Element of support}
+  {The largest element $\le R/t$ of the reduced support in use ($\cS_+-2$ in Section~\ref{sec:case-pg47} and Table~\ref{tab:cases}, and $\cS-2$ for $\PG(6,8)$ in the proof of Theorem~\ref{thm:exclusions}).}
+  {}
+  {tab:cases}
+\ReaderSymbol{sec:exclusions}{b}
+  {Upper bracket value}{Element of support}
+  {The smallest element $\ge R/t$ of the reduced support in use ($\cS_+-2$ in Section~\ref{sec:case-pg47} and Table~\ref{tab:cases}, and $\cS-2$ for $\PG(6,8)$ in the proof of Theorem~\ref{thm:exclusions}).}
+  {}
+  {tab:cases}
+\ReaderUse{sec:exclusions}{sec:feasibility}{\tau_0}
+\ReaderUse{sec:exclusions}{rem:one-sided}{\cS_+}
+\ReaderUse{sec:exclusions}{sec:coverage}{\varphi_m}
+\ReaderAlias{sec:exclusions}{\varphi_m}{\varphi_{15}}
+\ReaderSymbol{sec:exclusions}{\beta}
+  {Forced collision lower bound}{Nonnegative integer}
+  {The integer lower bound $\beta=\lceil\tau_0\rceil$ forced on $T_\ell$ for every secant $\ell$.}
+  {}
+  {tab:cases}
+\ReaderSymbol{sec:exclusions}{\theta_3}
+  {Projective space point count}{Positive integer}
+  {The number of points $\theta_j=(q^{j+1}-1)/(q-1)$ of $\PG(j,q)$.}
+  {}
+  {eq:counting-bound}
+\ReaderAlias{sec:exclusions}{\theta_3}{\theta_2}
+\ReaderAlias{sec:exclusions}{\theta_3}{\theta_4}
+\ReaderAlias{sec:exclusions}{\theta_3}{\theta_{d-1}}
+\ReaderAlias{sec:exclusions}{\theta_3}{\theta_d}
+\ReaderSymbol{sec:exclusions}{b_2}
+  {Hyperplane count by section size}{Nonnegative integer}
+  {The number of hyperplanes meeting $A$ in the subscripted number of points ($2$, $7$, $s_2$, or general $s$).}
+  {}
+  {sec:feasibility}
+\ReaderAlias{sec:exclusions}{b_2}{b_7}
+\ReaderAlias{sec:exclusions}{b_2}{b_{s_2}}
+\ReaderAlias{sec:exclusions}{b_2}{b_s}
+
+% --- Section 8: Limits of the method ---
+\ReaderUse{sec:limits}{paper-start}{\PG}
+\ReaderUse{sec:limits}{paper-start}{d}
+\ReaderUse{sec:limits}{paper-start}{q}
+\ReaderUse{sec:limits}{paper-start}{k}
+\ReaderUse{sec:limits}{paper-start}{s}
+\ReaderUse{sec:limits}{sec:introduction}{A}
+\ReaderUse{sec:limits}{sec:introduction}{x}
+\ReaderUse{sec:limits}{sec:introduction}{r}
+\ReaderUse{sec:limits}{sec:introduction}{Q}
+\ReaderUse{sec:limits}{sec:introduction}{\Lambda_0}
+\ReaderUse{sec:limits}{sec:introduction}{\cS}
+\ReaderUse{sec:limits}{sec:introduction}{T_\ell}
+\ReaderUse{sec:limits}{sec:introduction}{c}
+\ReaderUse{sec:limits}{sec:introduction}{o}
+\ReaderUse{sec:limits}{sec:preliminaries}{m}
+\ReaderUse{sec:limits}{sec:preliminaries}{c_4}
+\ReaderUse{sec:limits}{sec:preliminaries}{s_\Pi}
+\ReaderUse{sec:limits}{sec:preliminaries}{C_A^\perp}
+\ReaderUse{sec:limits}{sec:hyperplane-loss}{O}
+\ReaderUse{sec:limits}{sec:feasibility}{R}
+\ReaderUse{sec:limits}{sec:feasibility}{t}
+\ReaderSymbol{sec:limits}{\theta_d}
+  {Projective space point count}{Positive integer}
+  {The number of points $\theta_j=(q^{j+1}-1)/(q-1)$ of $\PG(j,q)$.}
+  {}
+  {eq:counting-bound}
+\ReaderAlias{sec:limits}{\theta_d}{\theta_{d-1}}
+\ReaderAlias{sec:limits}{\theta_d}{\theta_{d-2}}
+\ReaderSymbol{sec:limits}{Y_\ell}
+  {Formal secant point set}{$(q-1)$-point subset of $Y$}
+  {The $(q-1)$-point subset of $Y$ assigned to a pair $\ell\subseteq A$ in Proposition~\ref{prop:degree-countermodel}.}
+  {}
+  {prop:degree-countermodel}
+\ReaderSymbol{prop:degree-countermodel}{A}
+  {Abstract k-set}{Finite set of size $k$}
+  {An abstract $k$-element set playing the role of a cap in the formal countermodel.}
+  {}
+  {prop:degree-countermodel}
+\ReaderSymbol{prop:degree-countermodel}{k}
+  {Abstract set size}{Positive integer}
+  {The size $k=k(q)$ of the abstract set $A$, with $k\asymp q^{(d-1)/2}$.}
+  {}
+  {prop:degree-countermodel}
+\ReaderSymbol{prop:degree-countermodel}{N}
+  {Number of abstract pairs}{Positive integer}
+  {The number $N=\binom{k}{2}$ of unordered pairs in the abstract $k$-set $A$.}
+  {}
+  {prop:degree-countermodel}
+\ReaderSymbol{prop:degree-countermodel}{x}
+  {Formal covered point}{Element of $Y$}
+  {A point of the formal covered set $Y$.}
+  {}
+  {prop:degree-countermodel}
+\ReaderSymbol{prop:degree-countermodel}{\mathcal Q}
+  {Formal quadruple family}{Set of $M$ four-subsets of $A$}
+  {The chosen family of $M=\Lambda_0/3$ four-subsets of $A$ declared to be coplanar.}
+  {}
+  {prop:degree-countermodel}
+\ReaderSymbol{prop:degree-countermodel}{M}
+  {Formal quadruple count}{Nonnegative integer}
+  {The number $M=\Lambda_0/3$ of four-subsets in the family $\mathcal Q$.}
+  {}
+  {prop:degree-countermodel}
+\ReaderSymbol{prop:degree-countermodel}{Y}
+  {Formal covered point set}{Finite set of size $\theta_d-k$}
+  {An abstract set of $\theta_d-k$ points playing the role of the covered points off $A$.}
+  {}
+  {prop:degree-countermodel}
+\ReaderSymbol{prop:degree-countermodel}{\ell}
+  {Abstract pair}{Two-subset of $A$}
+  {An unordered pair $\ell\subseteq A$ playing the role of a secant.}
+  {}
+  {prop:degree-countermodel}
+\ReaderSymbol{prop:degree-countermodel}{r}
+  {Formal secant index}{Function on $Y$}
+  {The multiplicity $r(x)=\#\{\ell:x\in Y_\ell\}$ of a point $x\in Y$ across the sets $Y_\ell$.}
+  {}
+  {prop:degree-countermodel}
+\ReaderSymbol{prop:degree-countermodel}{T_\ell}
+  {Formal collision count}{Nonnegative integer}
+  {The count $\sum_{x\in Y_\ell}(r(x)-1)=\#\{B\in\mathcal Q:\ell\subseteq B\}$ for a pair $\ell\subseteq A$.}
+  {}
+  {prop:degree-countermodel}
+\ReaderSymbol{prop:degree-countermodel}{c_4}
+  {Formal quadruple count}{Nonnegative integer}
+  {The cardinality $|\mathcal Q|$ of the formal coplanar quadruple family.}
+  {}
+  {prop:degree-countermodel}
+\ReaderSymbol{prop:degree-countermodel}{B}
+  {Formal coplanar quadruple}{Four-subset in $\mathcal Q$}
+  {A four-subset of $A$ belonging to the family $\mathcal Q$.}
+  {}
+  {prop:degree-countermodel}
+\ReaderSymbol{prop:degree-countermodel}{z_{\ell,i}}
+  {Formal pencil-row entry}{Nonnegative integer}
+  {The $i$-th entry of the formal pencil row for $\ell$, satisfying $\sum_i z_{\ell,i}=k-2$ and $\sum_i\binom{z_{\ell,i}}{2}=T_\ell$.}
+  {}
+  {prop:degree-countermodel}
+\ReaderAlias{prop:degree-countermodel}{z_{\ell,i}}{z_{\ell,1}}
+\ReaderAlias{prop:degree-countermodel}{z_{\ell,i}}{z_{\ell,\theta_{d-2}}}
+\ReaderSymbol{prop:degree-countermodel}{i}
+  {Pencil-row index}{Integer $1\le i\le\theta_{d-2}$}
+  {Indexes the $\theta_{d-2}$ formal pencil-row entries $z_{\ell,i}$ for a pair $\ell$.}
+  {}
+  {prop:degree-countermodel}
+\ReaderUse{proof-prop:degree-countermodel}{prop:degree-countermodel}{A}
+\ReaderUse{proof-prop:degree-countermodel}{prop:degree-countermodel}{k}
+\ReaderUse{proof-prop:degree-countermodel}{prop:degree-countermodel}{N}
+\ReaderUse{proof-prop:degree-countermodel}{prop:degree-countermodel}{\mathcal Q}
+\ReaderUse{proof-prop:degree-countermodel}{prop:degree-countermodel}{M}
+\ReaderUse{proof-prop:degree-countermodel}{prop:degree-countermodel}{Y}
+\ReaderUse{proof-prop:degree-countermodel}{prop:degree-countermodel}{r}
+\ReaderUse{proof-prop:degree-countermodel}{prop:degree-countermodel}{T_\ell}
+\ReaderUse{proof-prop:degree-countermodel}{prop:degree-countermodel}{B}
+\ReaderSymbol{proof-prop:degree-countermodel}{K_4}
+  {Complete graph on four vertices}{Graph}
+  {A four-subset of $A$ regarded as a $K_4$ subgraph of $K_k$.}
+  {}
+  {proof-prop:degree-countermodel}
+\ReaderSymbol{proof-prop:degree-countermodel}{K_k}
+  {Complete graph on k vertices}{Graph}
+  {The complete graph on the $k$-set $A$ whose edges represent pairs of $A$.}
+  {}
+  {proof-prop:degree-countermodel}
+\ReaderSymbol{proof-prop:degree-countermodel}{a}
+  {First quadruple element}{Element of $B$}
+  {First element of a four-subset $B=\{a,b,c,d\}\in\mathcal Q$.}
+  {}
+  {proof-prop:degree-countermodel}
+\ReaderSymbol{proof-prop:degree-countermodel}{b}
+  {Second quadruple element}{Element of $B$}
+  {Second element of a four-subset $B=\{a,b,c,d\}\in\mathcal Q$.}
+  {}
+  {proof-prop:degree-countermodel}
+\ReaderSymbol{proof-prop:degree-countermodel}{c}
+  {Third quadruple element}{Element of $B$}
+  {Third element of a four-subset $B=\{a,b,c,d\}\in\mathcal Q$.}
+  {}
+  {proof-prop:degree-countermodel}
+\ReaderSymbol{scope:countermodel-quadruple}{d}
+  {Fourth quadruple element}{Element of $B$}
+  {Fourth element of a four-subset $B=\{a,b,c,d\}\in\mathcal Q$.}
+  {}
+  {proof-prop:degree-countermodel}
+\ReaderSymbol{proof-prop:degree-countermodel}{x_{ab|cd}}
+  {Formal shared point}{Element of $Y$}
+  {One of the three points $x_{ab|cd},x_{ac|bd},x_{ad|bc}$ of $Y$ shared by the opposite pairs of $B=\{a,b,c,d\}\in\mathcal Q$.}
+  {}
+  {proof-prop:degree-countermodel}
+\ReaderAlias{proof-prop:degree-countermodel}{x_{ab|cd}}{x_{ac|bd}}
+\ReaderAlias{proof-prop:degree-countermodel}{x_{ab|cd}}{x_{ad|bc}}
+
+% --- Section 9: Conclusion and open problems ---
+\ReaderUse{sec:conclusion}{paper-start}{d}
+\ReaderUse{sec:conclusion}{paper-start}{k}
+\ReaderUse{sec:conclusion}{sec:introduction}{Q}
+\ReaderUse{sec:conclusion}{sec:introduction}{\Lambda_0}
+\ReaderUse{sec:conclusion}{sec:preliminaries}{s_\Pi}
+\ReaderUse{sec:conclusion}{sec:preliminaries}{C_A^\perp}
+\ReaderUse{sec:conclusion}{sec:feasibility}{C_0}
+\ReaderSymbol{sec:conclusion}{\theta_{d-4}}
+  {Projective space point count}{Nonnegative integer}
+  {The number of points $\theta_j=(q^{j+1}-1)/(q-1)$ of $\PG(j,q)$, with $\theta_j=0$ for $j<0$.}
+  {}
+  {eq:counting-bound}

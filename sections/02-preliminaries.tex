@@ -32,6 +32,7 @@ uncovered points.  The counting bound~\eqref{eq:counting-bound} is the
 statement \(\Lambda_0\ge0\).
 
 \subsection{Coplanar quadruples through a secant}
+\label{sec:pencil}
 
 Let \(c_4(A)\) be the number of four-subsets of \(A\) contained in a
 plane.  For a secant \(\ell\) with endpoints \(a,b\) put
@@ -40,8 +41,10 @@ plane.  For a secant \(\ell\) with endpoints \(a,b\) put
 \]
 The \(\theta_{d-2}\) planes through \(\ell\) partition \(A\setminus\{a,b\}\);
 if the plane \(\pi\) contains \(z_\pi\) of these points then
+\ReaderScope{scope:pencil-quadruple}{Coplanar quadruple through a secant}%
 \(\{a,b,c,d\}\) is coplanar exactly when \(c\) and \(d\) lie in the same
-plane through \(\ell\), so
+plane through \(\ell\),\ReaderScopeEnd{}
+so
 \begin{equation}
  T_\ell=\sum_{\pi\supset\ell}\binomtwo{z_\pi},
  \qquad
@@ -50,6 +53,7 @@ plane through \(\ell\), so
  \sum_{\ell}T_\ell=6\,c_4(A).
 \label{eq:pencil}
 \end{equation}
+\ReaderCites{RuddSecantDefects}%
 Two secants with disjoint endpoints meet if and only if their four
 endpoints are coplanar, and then they meet at a point off \(A\).  Hence
 \(T_\ell\) also counts the secants meeting \(\ell\) outside \(A\), and a
@@ -58,6 +62,7 @@ point \(x\in\ell\setminus A\) accounts for \(r(x)-1\) of them:
  T_\ell=\sum_{x\in\ell\setminus A}\bigl(r(x)-1\bigr).
 \label{eq:secant-collisions}
 \end{equation}
+\ReaderCites{RuddSecantDefects}%
 These identities are from~\cite[Section~5]{RuddSecantDefects}, where a
 lower bound on every \(T_\ell\) is converted into a lower bound on
 \(\Lambda(A)\); we recall that conversion in Section~\ref{sec:coverage}.
@@ -67,6 +72,7 @@ pair} in the sense of Farr and
 Lison\v{e}k~\cite{FarrLisonek2006a,FarrLisonek2006}.
 
 \subsection{Character equations}
+\label{sec:character}
 
 For a hyperplane \(\Pi\) write \(s_\Pi=|A\cap\Pi|\).  Counting the
 hyperplanes through no point, one point, and two points of \(A\) gives
@@ -85,6 +91,7 @@ every point set and are the standard starting point for the study of
 intersection numbers.
 
 \subsection{The coding dictionary}
+\label{sec:coding}
 
 A complete cap spans \(\PG(d,q)\), since a cap inside a hyperplane covers
 no point outside it.  Take a generator matrix \(G\) with the \(k\) points

@@ -52,6 +52,7 @@ Let \(A\) be a \(k\)-cap in \(\PG(d,q)\), \(d\ge2\), and for a point
 If \(A\) is complete then \(0\le Q(s)\le\Lambda_0\) for every hyperplane
 section size \(s\).
 \end{theorem}
+\uses{eq:overlap-loss}%
 
 The lower inequality is the counting bound~\eqref{eq:counting-bound}
 applied inside the hyperplane; the upper inequality says that a
@@ -110,13 +111,17 @@ in \(\PG(6,9)\).  Hence
  t_2(6,8)\ge294,\quad t_2(6,9)\ge388 .
 \]
 \end{theorem}
+\uses{eq:counting-bound, prop:global-feasibility, eq:admissible, thm:hyperplane-loss, thm:local-bounds,
+  cor:closed-form, thm:secant-local, rem:one-sided, tab:cases}%
+\ReaderInteractive{section-sizes}%
 
 Each excluded size is the smallest \(k\) satisfying~\eqref{eq:counting-bound},
 so each bound improves the counting bound by one.  In four of the five
 cases the admissible set has two elements and the global character
 equations are already inconsistent over it; the fifth, \(\PG(6,8)\), has
 five admissible sizes separated by a gap of eleven around the mean, and is
-excluded by the coverage route.  A deterministic exact-arithmetic scan
+excluded by the coverage route as well as by the global character
+equations.  A deterministic exact-arithmetic scan
 over \(d\le6\) and small \(q\) (Section~\ref{sec:exclusions}) finds no
 other gain over the counting bound in dimension at least four, and never a
 gain of more than one.  Section~\ref{sec:limits} explains why: one step

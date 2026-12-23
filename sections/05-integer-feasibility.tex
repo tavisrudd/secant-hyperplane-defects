@@ -19,6 +19,7 @@ nonnegative integers \((b_s)_{s\in\cS}\) with
  \sum_{s\in\cS}\binomtwo{s}b_s=N\,\theta_{d-2}.
 \]
 \end{proposition}
+\uses{thm:hyperplane-loss, eq:admissible, eq:character}%
 
 When \(\cS=\{s_1,s_2\}\) has two elements the first two equations
 determine \(b_{s_2}=(k\theta_{d-1}-s_1\theta_d)/(s_2-s_1)\), which must be
@@ -61,6 +62,7 @@ solutions of the first two equations that satisfy
 and if the first two equations have no nonnegative integer solution, or
 no solution meets the congruence, then no such cap exists.
 \end{theorem}
+\uses{thm:secant-hyperplane-moments, thm:hyperplane-loss, eq:secant-collisions}%
 
 \begin{proof}
 The three equations are Theorem~\ref{thm:secant-hyperplane-moments}
@@ -111,6 +113,7 @@ Then \(T_\ell\ge\lceil\tau_0\rceil\) for every secant, and the number of
 hyperplanes through \(\ell\) whose section size is not \(a+2\) or \(b+2\)
 is at most \(2D(T_\ell-\tau_0)/(b-a+1)\).
 \end{corollary}
+\uses{lem:bracket, thm:local-bounds}%
 
 \begin{proof}
 Apply Lemma~\ref{lem:bracket} to~\eqref{eq:local-system}:
@@ -128,6 +131,7 @@ Section~\ref{sec:coverage} with what the total loss can afford.
 
 \begin{remark}[One-sided version]
 \label{rem:one-sided}
+\uses{thm:local-bounds, cor:closed-form, thm:hyperplane-loss}%
 Both Theorem~\ref{thm:local-bounds} and Corollary~\ref{cor:closed-form}
 remain valid with \(\cS\) replaced by the larger set
 \(\cS_+=\{s:Q(s)\ge0\}\), which uses only the lower half of

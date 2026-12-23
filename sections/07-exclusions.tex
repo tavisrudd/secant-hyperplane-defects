@@ -5,6 +5,9 @@ We first work one case by hand, then give the data for all five, and
 finally describe the exact scan that found them.
 
 \subsection{A complete 31-cap in \texorpdfstring{\(\PG(4,7)\)}{PG(4,7)}}
+\label{sec:case-pg47}
+\ReaderPartOf{thm:exclusions}%
+\uses{eq:counting-bound, thm:hyperplane-loss, eq:character, thm:local-bounds, cor:closed-form, rem:one-sided, thm:secant-local}%
 
 Suppose \(A\) is a complete \(31\)-cap in \(\PG(4,7)\).  Then \(N=465\),
 \(\theta_3=400\), \(\theta_4=2801\), and
@@ -39,6 +42,8 @@ Theorem~\ref{thm:secant-local} with \(m=15\) then demands
 \(\Lambda_0=20\).  Either route proves \(t_2(4,7)\ge32\).
 
 \subsection{The five cases}
+\label{sec:cases}
+\ReaderPartOf{thm:exclusions}%
 
 Table~\ref{tab:cases} gives the same data for all five parameter sets.
 In each, \(k\) is the smallest integer satisfying the counting
@@ -84,13 +89,17 @@ admissible value between them;
 Corollary~\ref{cor:closed-form} gives \(\tau_0=5009/256\), so every
 secant has \(T_\ell\ge20\), and Theorem~\ref{thm:secant-local} with
 \(N=42778\), \(m=146\) demands \(\Lambda_0\ge42778\cdot\tfrac{20}{21}>40740\)
-against \(\Lambda_0=146\).  In the four two-element cases the one-sided
+against \(\Lambda_0=146\).  The global character equations are also
+inconsistent here: \((s-31)(s-43)\ge0\) on \(\cS\), whereas
+Proposition~\ref{prop:global-feasibility} gives
+\(\sum_{s\in\cS}(s-31)(s-43)b_s=-1151556\).  In the four two-element cases the one-sided
 local route of Table~\ref{tab:cases} gives an independent proof.  The
 arithmetic in the table is replayed by the exact-arithmetic script
 described below.
 \end{proof}
 
 \subsection{The scan and where it stops}
+\label{sec:scan}
 
 The tests of Sections~\ref{sec:feasibility} and~\ref{sec:coverage} are
 finite for every \((d,q,k)\).  A deterministic script, using only exact

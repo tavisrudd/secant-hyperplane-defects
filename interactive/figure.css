@@ -1,0 +1,11 @@
+#reader .shd .shd-plot,#reader .shd .shd-bars{max-width:28rem;margin:.4em auto}
+#reader .shd-plot .shd-band{fill:color-mix(in srgb,var(--blue) 18%,transparent);stroke:var(--blue);stroke-width:.7}
+#reader .shd-plot .shd-axis{stroke:var(--muted);stroke-width:1;fill:none}
+#reader .shd-plot .shd-in{fill:var(--blue);stroke:var(--blue);stroke-width:1.5}
+#reader .shd-plot .shd-out{fill:var(--paper);stroke:var(--rust);stroke-width:1.5}
+#reader .shd-plot .shd-sel{stroke:var(--ink);stroke-width:2.2}
+#reader .shd-plot .shd-tick{text-anchor:middle}
+#reader .shd-bars .shd-demand{fill:var(--rust)}
+#reader .shd-bars .shd-have{fill:var(--blue)}
+#reader .shd .track{display:flex;gap:.6em;width:100%;align-items:center}
+#reader .shd output{min-width:2em;text-align:right;color:var(--blue)}

@@ -1,0 +1,58 @@
+{
+  "context": "A [cap](term:cap) in a finite projective space has no three points on a line, and counting the points that its secants can cover gives the classical lower bound for the size of a complete cap. This paper shows that every hyperplane must carry a prescribed share of the slack in that count, the [overlap loss](term:loss), and uses this to raise the lower bound by one in five cases.",
+  "results": [
+    ["thm:hyperplane-loss", "Each hyperplane carries a share of the loss fixed by the number of cap points in it."],
+    ["thm:exclusions", "Five sizes equal to the counting bound admit no complete cap."]
+  ],
+  "figure": {
+    "title": "Section sizes in PG(4,7)",
+    "text": "Choose a cap size of 31 or 32 and move the number of cap points in a solid (a hyperplane of PG(4,7)). Watch which sizes keep the loss between zero and the total, and whether the [counting equations](term:characters) can then be solved."
+  },
+  "matters": [
+    "A complete cap of size 31 in \\(\\operatorname{PG}(4,7)\\) would meet every solid (hyperplane) in one of two [admissible sizes](term:admissible), 2 or 7, and the [counting equations](term:characters) have no integer solution over them.",
+    "The gain is one step. In every case the paper scanned, one step above the counting bound makes the admissible sizes an interval, and the tests are then satisfied.",
+    "In dimension at least four and for large field orders, the incidence identities alone cannot force a positive proportion of secants to meet one another: [formal data](result:prop:degree-countermodel) satisfy them with almost every secant meeting none, so an argument needs a further constraint such as the hyperplane identity."
+  ],
+  "related": [
+    {
+      "paper": "arcs-complete-outside-conic",
+      "relation": "The overlap loss and the secant-local coverage bound used here come from this paper, which also allows a prescribed set of holes."
+    },
+    {
+      "paper": "integral-secant-arcs",
+      "relation": "The integer-envelope viewpoint comes from this paper. There the degrees are secant occupancies or point and block incidences; here they are hyperplane section sizes."
+    }
+  ],
+  "terms": {
+    "cap": {
+      "title": "Complete cap",
+      "text": "A cap is a set of points with no three on a line. A line through two of them is a secant, and the cap is complete when every other point lies on a secant.",
+      "pictures": [
+        {
+          "image": "terms/fano-cap.svg",
+          "alt": "The seven-point plane with four filled cap points joined in pairs by six straight secants. The other three points are hollow and lie on a dashed circular line.",
+          "caption": "A complete cap of four points in the plane of order two. Each of the three other points lies on two secants. They form the one external line, drawn as a dashed circle."
+        }
+      ],
+      "more": {"text": "Arcs and caps in finite geometry", "url": "https://en.wikipedia.org/wiki/Arc_(projective_geometry)"}
+    },
+    "loss": {
+      "title": "Overlap loss",
+      "text": "A point off the cap on \\(r\\) secants adds \\(r-1\\) to the loss. For a complete cap the total is the amount by which the points carried by all secants, plus the cap, exceed the number of points of the space.",
+      "pictures": [],
+      "more": {"text": "Projective spaces over finite fields", "url": "https://en.wikipedia.org/wiki/Galois_geometry"}
+    },
+    "admissible": {
+      "title": "Admissible section size",
+      "text": "A number \\(s\\) of cap points in a hyperplane for which the loss inside that hyperplane, a quadratic in \\(s\\), lies between zero and the total loss. A complete cap can have no other section sizes.",
+      "pictures": [],
+      "more": {"text": "Hyperplanes", "url": "https://en.wikipedia.org/wiki/Hyperplane"}
+    },
+    "characters": {
+      "title": "Character equations",
+      "text": "Three counts that relate the numbers of hyperplanes of each section size to the size of the cap: all hyperplanes, incidences with cap points, and incidences with pairs of cap points.",
+      "pictures": [],
+      "more": {"text": "Double counting", "url": "https://en.wikipedia.org/wiki/Double_counting_(proof_technique)"}
+    }
+  }
+}
