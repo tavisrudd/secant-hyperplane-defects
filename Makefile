@@ -1,7 +1,8 @@
 export SOURCE_DATE_EPOCH = 1788739200
 export FORCE_SOURCE_DATE = 1
 
-TEXSHELL ?= nix develop .\#manuscript --command
+# toolchain/ holds only the flake files, so Nix does not copy the paper into its store.
+TEXSHELL ?= nix develop 'path:./toolchain\#manuscript' --command
 LATEXMK ?= $(TEXSHELL) latexmk
 LATEXMK_FLAGS ?= -xelatex -interaction=nonstopmode -halt-on-error
 PYTHON ?= nix shell nixpkgs\#python3 -c python3
